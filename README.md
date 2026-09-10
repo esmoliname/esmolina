@@ -20,25 +20,19 @@
 
 <!-- ───────────────────────── WHOAMI ───────────────────────── -->
 
+<h3 align="center"><code>$ ./WHOAMI</code></h3>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/%24%20.%2FWHOAMI-0d1117?style=for-the-badge&logo=gnometerminal&logoColor=00F0FF&labelColor=0d1117" />
+  <b>Ingeniero Full Stack</b> especializado en el diseño y despliegue de <b>Sistemas Multi-Agente</b> y <b>Ecosistemas de IA Autónomos</b>.<br />
+  Enfocado en arquitecturas orientadas a eventos, automatización resiliente e infraestructura cloud de alto rendimiento.
 </p>
 
 <p align="center">
-  <strong>Esteban Molina Meza</strong> — Full Stack & AI Agent Architect<br/>
-  <br/>
-  Ingeniero Full Stack y Arquitecto de Agentes de IA especializado en
-  <b>TypeScript</b>, <b>Python</b> y <b>Sistemas Multi-Agente</b>.<br/>
-  Diseño arquitecturas escalables, flujos de automatización resilientes
-  y software de alto rendimiento.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/USER-esmoliname-161b22?style=flat&logo=github&logoColor=00F0FF&labelColor=161b22&color=0d1117" alt="User" />
+  <img src="https://img.shields.io/badge/CORE-TypeScript_%7C_Python-161b22?style=flat-square&logo=python&logoColor=00f2fe&labelColor=161b22" alt="Core" />
   &nbsp;
-  <img src="https://img.shields.io/badge/ROLE-Full_Stack_%26_AI_Agent_Architect-161b22?style=flat&logo=visualstudiocode&logoColor=9D4EDD&labelColor=161b22&color=0d1117" alt="Role" />
+  <img src="https://img.shields.io/badge/SPECIALTY-Multi--Agent_Architectures-161b22?style=flat-square&logo=diagramsdotnet&logoColor=a855f7&labelColor=161b22" alt="Specialty" />
   &nbsp;
-  <img src="https://img.shields.io/badge/FOCUS-AI_Agents_%7C_Cloud_%7C_TypeScript-161b22?style=flat&logo=lightning&logoColor=00F0FF&labelColor=161b22&color=0d1117" alt="Focus" />
+  <img src="https://img.shields.io/badge/TARGET-Scalable_Autonomous_Workflows-161b22?style=flat-square&logo=lightning&logoColor=00f2fe&labelColor=161b22" alt="Target" />
 </p>
 
 <br/>
