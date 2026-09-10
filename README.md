@@ -20,7 +20,7 @@
 
 <!-- ───────────────────────── WHOAMI ───────────────────────── -->
 
-<h3 align="center"><code>$ ./WHOAMI</code></h3>
+<h3 align="center">$ ./WHOAMI</h3>
 
 <p align="center">
   <b>Ingeniero Full Stack</b> especializado en el diseño y despliegue de <b>Sistemas Multi-Agente</b> y <b>Ecosistemas de IA Autónomos</b>.<br />
