@@ -37,6 +37,17 @@
 
 <br/>
 
+<!-- ───────────────────────── HOLOGRAM_PROJECTION ───────────────────────── -->
+
+<h3 align="center">$./HOLOGRAM_PROJECTION</h3>
+
+<!-- Local transparent 3D render will be linked here -->
+<p align="center">
+  <img src="assets/core-3d.webp" width="200px" alt="3D Hologram Core" />
+</p>
+
+<br/>
+
 <!-- ───────────────────────── STACK ───────────────────────── -->
 
 <p align="center">
@@ -82,6 +93,39 @@
 
 <br/>
 
+<!-- ───────────────────────── ACTIVE_PROCESSES ───────────────────────── -->
+
+<h3 align="center">$./ACTIVE_PROCESSES</h3>
+
+<table align="center" style="border-collapse: separate; border-spacing: 12px; width: 95%; max-width: 840px;">
+  <thead>
+    <tr>
+      <th align="left" style="background: rgba(13, 17, 23, 0.75); border: 1px solid rgba(0, 240, 255, 0.25); border-radius: 8px; padding: 10px 16px; color: #00F0FF; box-shadow: 0 4px 16px rgba(0, 240, 255, 0.08); backdrop-filter: blur(8px);">Process</th>
+      <th align="left" style="background: rgba(13, 17, 23, 0.75); border: 1px solid rgba(157, 78, 221, 0.25); border-radius: 8px; padding: 10px 16px; color: #9D4EDD; box-shadow: 0 4px 16px rgba(157, 78, 221, 0.08); backdrop-filter: blur(8px);">Stack</th>
+      <th align="center" style="background: rgba(13, 17, 23, 0.75); border: 1px solid rgba(0, 240, 255, 0.25); border-radius: 8px; padding: 10px 16px; color: #00F0FF; box-shadow: 0 4px 16px rgba(0, 240, 255, 0.08); backdrop-filter: blur(8px);">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(0, 240, 255, 0.2); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08); backdrop-filter: blur(10px); color: #e6edf3;"><strong>Vocdata.ai</strong></td>
+      <td style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(157, 78, 221, 0.2); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08); backdrop-filter: blur(10px); color: #c9d1d9;"><code>Next.js, B2B, Liquid Glass</code></td>
+      <td align="center" style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(0, 240, 255, 0.25); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(0, 240, 255, 0.12); backdrop-filter: blur(10px); color: #00F0FF;"><code>[■■■■■■■■□□] 80% BUILDING</code></td>
+    </tr>
+    <tr>
+      <td style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(0, 240, 255, 0.2); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08); backdrop-filter: blur(10px); color: #e6edf3;"><strong>Arkik Productions</strong></td>
+      <td style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(157, 78, 221, 0.2); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08); backdrop-filter: blur(10px); color: #c9d1d9;"><code>Vue 3, Zero-Trust, Glass UI</code></td>
+      <td align="center" style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(16, 185, 129, 0.12); backdrop-filter: blur(10px); color: #10b981;"><code>[■■■■■■■■■■] 100% ONLINE</code></td>
+    </tr>
+    <tr>
+      <td style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(0, 240, 255, 0.2); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08); backdrop-filter: blur(10px); color: #e6edf3;"><strong>Signal Intelligence</strong></td>
+      <td style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(157, 78, 221, 0.2); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08); backdrop-filter: blur(10px); color: #c9d1d9;"><code>FastAPI, Three.js, WebXR</code></td>
+      <td align="center" style="background: rgba(22, 27, 34, 0.65); border: 1px solid rgba(157, 78, 221, 0.25); border-radius: 10px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(157, 78, 221, 0.12); backdrop-filter: blur(10px); color: #9D4EDD;"><code>[■■■■■■■■■■] 100% DEPLOYED</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<br/>
+
 <!-- ───────────────────────── TELEMETRY ───────────────────────── -->
 
 <p align="center">
@@ -102,8 +146,9 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=esmoliname&layout=compact&theme=transparent&hide_border=true&title_color=00F0FF&text_color=c9d1d9&label_color=9D4EDD&bg_color=0d1117" alt="Top Languages" width="48%" />
 </p>
 
+<!-- github-profile-3d-contrib -->
 <p align="center">
-  <img src="https://ghchart.rshah.org/00F0FF/esmoliname" alt="GitHub Contribution Grid" width="95%" />
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub 3D Contribution Graph" width="95%" />
 </p>
 
 <p align="center">
